@@ -3,7 +3,7 @@ app information
 
 länk 
 
-frameworks används
+frameworks](https://github.com/KaanLebau/QUIZZAPP/wiki/Frameworks) används
 
 mvp visualisering
 
